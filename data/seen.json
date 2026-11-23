@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-16T03:02:52.671Z",
+  "updated_at": "2026-11-23T03:01:41.435Z",
   "records": [
     {
       "url": "https://www.aircargonews.net/ground-handler/2026/09/sats-tests-autonomous-vehicles-to-speed-up-changi-handler-operations/",
@@ -1261,6 +1261,125 @@
       "published_at": "2026-11-12T21:45:00.000Z",
       "publication_id": "pilot:2026-W46:2026-11-16T03:02:52.671Z",
       "week_id": "2026-W46"
+    },
+    {
+      "url": "https://cargoforwarder.eu/2026/11/22/cargoai-introduces-cargoquality-for-better-air-cargo-steering/",
+      "title": "CargoAi introduces CargoQUALITY for better air cargo steering",
+      "published_at": "2026-11-22T17:28:48.000Z",
+      "publication_id": "pilot:2026-W47:2026-11-23T03:01:41.435Z",
+      "week_id": "2026-W47"
+    },
+    {
+      "url": "https://aircargoweek.com/avianca-cargo-and-gollog-expand-ibs-software-agreement-in-digital-drive/",
+      "title": "Avianca Cargo and GOLLOG expand IBS Software agreement in digital drive",
+      "published_at": "2026-11-17T09:50:22.000Z",
+      "publication_id": "pilot:2026-W47:2026-11-23T03:01:41.435Z",
+      "week_id": "2026-W47"
+    },
+    {
+      "url": "https://cargoforwarder.eu/2026/11/22/unilode-and-teleport-extend-uld-leasing-partnership/",
+      "title": "Unilode and Teleport extend ULD leasing partnership",
+      "published_at": "2026-11-22T17:30:12.000Z",
+      "publication_id": "pilot:2026-W47:2026-11-23T03:01:41.435Z",
+      "week_id": "2026-W47"
+    },
+    {
+      "url": "https://aviationindustry-news.com/from-fragmented-flight-information-to-clear-decision-support-pilots-can-count-on/",
+      "title": "From Fragmented Flight Information to Clear Decision Support Pilots Can Count On",
+      "published_at": "2026-11-20T07:56:00.000Z",
+      "publication_id": "pilot:2026-W47:2026-11-23T03:01:41.435Z",
+      "week_id": "2026-W47"
+    },
+    {
+      "url": "https://www.freightwaves.com/news/dhl-express-makes-customs-clearance-easier-for-small-cross-border-shippers",
+      "title": "DHL Express makes customs clearance easier for small cross-border shippers",
+      "published_at": "2026-11-21T13:38:56.000Z",
+      "publication_id": "pilot:2026-W47:2026-11-23T03:01:41.435Z",
+      "week_id": "2026-W47"
+    },
+    {
+      "url": "https://www.skycargo.com/media-centre/emirates-skycargo-and-virgin-atlantic-cargo-sign-mou-to-strengthen-global-connectivity/",
+      "title": "Emirates SkyCargo and Virgin Atlantic Cargo sign MoU to strengthen global connectivity",
+      "published_at": "2026-11-17T09:07:00.000Z",
+      "publication_id": "pilot:2026-W47:2026-11-23T03:01:41.435Z",
+      "week_id": "2026-W47"
+    },
+    {
+      "url": "https://www.stattimes.com/air-cargo/ai-shipments-challenge-festive-season-air-cargo-capacity-1361369",
+      "title": "AI shipments challenge festive-season air cargo capacity",
+      "published_at": "2026-11-20T16:30:14.000Z",
+      "publication_id": "pilot:2026-W47:2026-11-23T03:01:41.435Z",
+      "week_id": "2026-W47"
+    },
+    {
+      "url": "https://spectrum.ieee.org/optical-computing-ai",
+      "title": "AI Is Giving Optical Computing Another Shot",
+      "published_at": "2026-11-17T14:00:03.000Z",
+      "publication_id": "pilot:2026-W47:2026-11-23T03:01:41.435Z",
+      "week_id": "2026-W47"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/",
+      "title": "Announcing Amazon Textract Insights: Verifiable generative AI for documents",
+      "published_at": "2026-11-20T20:22:00.000Z",
+      "publication_id": "pilot:2026-W47:2026-11-23T03:01:41.435Z",
+      "week_id": "2026-W47"
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
+      "title": "This smell startup says its AI nose is as good as a human’s",
+      "published_at": "2026-11-18T10:20:30.000Z",
+      "publication_id": "pilot:2026-W47:2026-11-23T03:01:41.435Z",
+      "week_id": "2026-W47"
+    },
+    {
+      "url": "https://www.therobotreport.com/agile-robots-raises-500m-to-increase-production-capacity/",
+      "title": "Agile Robots raises $500M to increase production capacity",
+      "published_at": "2026-11-16T17:47:48.000Z",
+      "publication_id": "pilot:2026-W47:2026-11-23T03:01:41.435Z",
+      "week_id": "2026-W47"
+    },
+    {
+      "url": "https://www.wamda.com/2026/11/shaffra-establishes-saudi-headquarters-ai-workforce-deployments-grow",
+      "title": "Shaffra establishes Saudi headquarters as AI workforce deployments grow",
+      "published_at": "2026-11-18T22:19:57.000Z",
+      "publication_id": "pilot:2026-W47:2026-11-23T03:01:41.435Z",
+      "week_id": "2026-W47"
+    },
+    {
+      "url": "https://www.wamda.com/2026/11/waed-ventures-backs-saudi-cybersecurity-startup-cognna",
+      "title": "Wa&#039;ed Ventures backs Saudi cybersecurity startup COGNNA",
+      "published_at": "2026-11-16T14:55:15.000Z",
+      "publication_id": "pilot:2026-W47:2026-11-23T03:01:41.435Z",
+      "week_id": "2026-W47"
+    },
+    {
+      "url": "https://tech.eu/2026/11/18/goldman-sachs-leads-280m-funding-round-in-payhawk/",
+      "title": "Goldman Sachs leads $280M funding round in Payhawk",
+      "published_at": "2026-11-18T08:32:00.000Z",
+      "publication_id": "pilot:2026-W47:2026-11-23T03:01:41.435Z",
+      "week_id": "2026-W47"
+    },
+    {
+      "url": "https://tech.eu/2026/11/19/london-based-boltz-raises-110m-series-a/",
+      "title": "London-based Boltz raises $110M Series A",
+      "published_at": "2026-11-19T10:04:00.000Z",
+      "publication_id": "pilot:2026-W47:2026-11-23T03:01:41.435Z",
+      "week_id": "2026-W47"
+    },
+    {
+      "url": "https://www.scmp.com/tech/big-tech/article/3375253/ai-agents-are-getting-wallets-hong-kong-ready-them",
+      "title": "AI agents are getting wallets. Is Hong Kong ready for them?",
+      "published_at": "2026-11-21T02:30:05.000Z",
+      "publication_id": "pilot:2026-W47:2026-11-23T03:01:41.435Z",
+      "week_id": "2026-W47"
+    },
+    {
+      "url": "https://gazeteoksijen.com/bilim-ve-teknoloji/turk-matematikci-levent-alpoge-167-yillik-riemann-hipotezini-cozdugunu-duyurdu-296779",
+      "title": "Türk matematikçi Levent Alpöge, 167 yıllık Riemann hipotezini çözdüğünü duyurdu",
+      "published_at": "2026-11-20T22:13:00.000Z",
+      "publication_id": "pilot:2026-W47:2026-11-23T03:01:41.435Z",
+      "week_id": "2026-W47"
     }
   ]
 }
