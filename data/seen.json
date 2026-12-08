@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-30T03:03:45.776Z",
+  "updated_at": "2026-12-07T03:02:01.344Z",
   "records": [
     {
       "url": "https://www.aircargonews.net/ground-handler/2026/09/sats-tests-autonomous-vehicles-to-speed-up-changi-handler-operations/",
@@ -1562,6 +1562,125 @@
       "published_at": "2026-11-23T22:29:19.349Z",
       "publication_id": "pilot:2026-W48:2026-11-30T03:03:45.776Z",
       "week_id": "2026-W48"
+    },
+    {
+      "url": "https://www.stattimes.com/air-cargo/iag-cargo-standardises-digital-documentation-12864864",
+      "title": "IAG Cargo standardises digital documentation",
+      "published_at": "2026-12-04T05:30:38.000Z",
+      "publication_id": "pilot:2026-W49:2026-12-07T03:02:01.344Z",
+      "week_id": "2026-W49"
+    },
+    {
+      "url": "https://cargoforwarder.eu/2026/12/06/logistaas-brings-chatgpt-and-claude-into-its-shipping-data/",
+      "title": "Logistaas brings ChatGPT and Claude into its shipping data",
+      "published_at": "2026-12-06T20:31:27.000Z",
+      "publication_id": "pilot:2026-W49:2026-12-07T03:02:01.344Z",
+      "week_id": "2026-W49"
+    },
+    {
+      "url": "https://aircargoweek.com/mecalux-opens-new-gijon-ai-and-warehouse-software-technology-centre/",
+      "title": "Mecalux opens new Gijón AI and warehouse software technology centre",
+      "published_at": "2026-12-03T14:46:05.000Z",
+      "publication_id": "pilot:2026-W49:2026-12-07T03:02:01.344Z",
+      "week_id": "2026-W49"
+    },
+    {
+      "url": "https://aircargoweek.com/blood-samples-could-be-delivered-93-percent-faster-as-bt-launches-airbornerf/",
+      "title": "Blood samples could be delivered 93 percent faster as BT launches AirborneRF",
+      "published_at": "2026-12-02T11:56:14.000Z",
+      "publication_id": "pilot:2026-W49:2026-12-07T03:02:01.344Z",
+      "week_id": "2026-W49"
+    },
+    {
+      "url": "https://aviationindustry-news.com/zayed-international-airport-strengthens-resilience-and-cyber-security-with-frequentis-voice-communication-system/",
+      "title": "Zayed International Airport Strengthens Resilience and Cyber Security with FREQUENTIS Voice Communication System",
+      "published_at": "2026-12-04T07:35:59.000Z",
+      "publication_id": "pilot:2026-W49:2026-12-07T03:02:01.344Z",
+      "week_id": "2026-W49"
+    },
+    {
+      "url": "https://www.futuretravelexperience.com/2026/12/united-airlines-expands-starlink-connectivity-as-part-of-wider-passenger-experience-investment/",
+      "title": "United Airlines expands Starlink connectivity as part of wider passenger experience investment",
+      "published_at": "2026-12-05T12:39:59.000Z",
+      "publication_id": "pilot:2026-W49:2026-12-07T03:02:01.344Z",
+      "week_id": "2026-W49"
+    },
+    {
+      "url": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution",
+      "title": "Augment raises $100 million to expand AI agents across freight and distribution",
+      "published_at": "2026-12-01T21:11:12.000Z",
+      "publication_id": "pilot:2026-W49:2026-12-07T03:02:01.344Z",
+      "week_id": "2026-W49"
+    },
+    {
+      "url": "https://www.wamda.com/2026/11/ziina-raises-52-million-series-b-growing-recurring-revenue-18-fold",
+      "title": "Ziina raises $52 million Series B after growing recurring revenue 18-fold",
+      "published_at": "2026-11-30T06:44:55.000Z",
+      "publication_id": "pilot:2026-W49:2026-12-07T03:02:01.344Z",
+      "week_id": "2026-W49"
+    },
+    {
+      "url": "https://webrazzi.com/2026/12/03/yapay-zeka-sirketi-discovery-loop-1-2-milyar-dolar-tohum-yatirim-aldi/",
+      "title": "Yapay zeka şirketi Discovery Loop, 1,2 milyar dolar tohum yatırım aldı",
+      "published_at": "2026-12-03T12:00:00.000Z",
+      "publication_id": "pilot:2026-W49:2026-12-07T03:02:01.344Z",
+      "week_id": "2026-W49"
+    },
+    {
+      "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
+      "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
+      "published_at": "2026-12-04T19:25:21.000Z",
+      "publication_id": "pilot:2026-W49:2026-12-07T03:02:01.344Z",
+      "week_id": "2026-W49"
+    },
+    {
+      "url": "https://pandaily.com/horizon-robotics-holomotion-2-holobrain-unitree-g1-validation",
+      "title": "Horizon Robotics Releases HoloMotion-2 Whole-Body Control Model With G1 Validation",
+      "published_at": "2026-12-06T07:25:23.000Z",
+      "publication_id": "pilot:2026-W49:2026-12-07T03:02:01.344Z",
+      "week_id": "2026-W49"
+    },
+    {
+      "url": "https://www.scmp.com/tech/tech-trends/article/3376921/alibaba-opens-qwen-powered-ai-research-system-global-scientists-academic-push",
+      "title": "Alibaba opens Qwen-powered AI research system to global scientists in academic push",
+      "published_at": "2026-12-04T13:30:16.000Z",
+      "publication_id": "pilot:2026-W49:2026-12-07T03:02:01.344Z",
+      "week_id": "2026-W49"
+    },
+    {
+      "url": "https://pandaily.com/jcet-xdipe-photoelectric-integration-packaging-platform",
+      "title": "JCET Unveils XDIPE Photoelectric Integration Packaging Platform at APDC",
+      "published_at": "2026-12-05T07:39:19.000Z",
+      "publication_id": "pilot:2026-W49:2026-12-07T03:02:01.344Z",
+      "week_id": "2026-W49"
+    },
+    {
+      "url": "https://webrazzi.com/2026/12/03/google-yeni-veri-merkezi-kampusu-icin-17-milyar-dolar-yatirim-yapacak/",
+      "title": "Google, yeni veri merkezi kampüsü için 17 milyar dolar yatırım yapacak",
+      "published_at": "2026-12-03T10:00:00.000Z",
+      "publication_id": "pilot:2026-W49:2026-12-07T03:02:01.344Z",
+      "week_id": "2026-W49"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+      "title": "China proposes ‘emotions kill switch’ for robot companions",
+      "published_at": "2026-12-03T15:37:09.000Z",
+      "publication_id": "pilot:2026-W49:2026-12-07T03:02:01.344Z",
+      "week_id": "2026-W49"
+    },
+    {
+      "url": "https://gazeteoksijen.com/yazarlar/m-serdar-kuzuloglu/dijital-kiyametin-sifresi-cozuluyor-298151",
+      "title": "Dijital kıyametin şifresi çözülüyor",
+      "published_at": "2026-12-04T01:30:00.000Z",
+      "publication_id": "pilot:2026-W49:2026-12-07T03:02:01.344Z",
+      "week_id": "2026-W49"
+    },
+    {
+      "url": "https://interestingengineering.com/military/usaf-turns-to-humanoid-for-aircraft-repairs",
+      "title": "US Air Force turns to humanoid robots to speed up aircraft repairs",
+      "published_at": "2026-12-03T09:33:49.000Z",
+      "publication_id": "pilot:2026-W49:2026-12-07T03:02:01.344Z",
+      "week_id": "2026-W49"
     }
   ]
 }

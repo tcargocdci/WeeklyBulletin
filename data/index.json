@@ -3,6 +3,19 @@
   "bulletins": [
     {
       "environment": "pilot",
+      "publication_id": "pilot:2026-W49:2026-12-07T03:02:01.344Z",
+      "initial_test_snapshot": true,
+      "date": "2026-12-07",
+      "week_id": "2026-W49",
+      "frequency": "weekly",
+      "period_start": "2026-11-30T03:00:00.374Z",
+      "period_end": "2026-12-07T03:00:00.374Z",
+      "path": "data/bulletins/2026-W49.json",
+      "article_count": 17,
+      "generated_at": "2026-12-07T03:02:01.344Z"
+    },
+    {
+      "environment": "pilot",
       "publication_id": "pilot:2026-W48:2026-11-30T03:03:45.776Z",
       "initial_test_snapshot": true,
       "date": "2026-11-30",
