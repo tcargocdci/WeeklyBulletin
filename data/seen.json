@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-07T03:02:01.344Z",
+  "updated_at": "2026-12-14T03:02:18.501Z",
   "records": [
     {
       "url": "https://www.aircargonews.net/ground-handler/2026/09/sats-tests-autonomous-vehicles-to-speed-up-changi-handler-operations/",
@@ -1681,6 +1681,146 @@
       "published_at": "2026-12-03T09:33:49.000Z",
       "publication_id": "pilot:2026-W49:2026-12-07T03:02:01.344Z",
       "week_id": "2026-W49"
+    },
+    {
+      "url": "https://www.stattimes.com/videos/conversations/smartkargos-olivier-houri-on-ai-apps-that-must-earn-revenue-12875953",
+      "title": "SmartKargo's Olivier Houri on AI apps that must earn revenue",
+      "published_at": "2026-12-08T05:51:23.000Z",
+      "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
+      "week_id": "2026-W50"
+    },
+    {
+      "url": "https://cargoforwarder.eu/2026/12/13/menzies-aviation-completes-4-year-mach-roll-out/",
+      "title": "Menzies Aviation completes 4-year MACH roll-out",
+      "published_at": "2026-12-13T19:27:42.000Z",
+      "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
+      "week_id": "2026-W50"
+    },
+    {
+      "url": "https://aviationindustry-news.com/sita-incheon-airports-integrated-airport-operations-center-cuts-weather-warning-response-time-by-up-to-65-with-an-ai-agent/",
+      "title": "Incheon Airport’s Integrated Airport Operations Center Cuts Weather Warning Response Time by up to 65% with an AI Agent",
+      "published_at": "2026-12-10T09:14:23.000Z",
+      "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
+      "week_id": "2026-W50"
+    },
+    {
+      "url": "https://www.aircargonews.net/technology/2026/12/cathay-cargo-continues-roll-out-of-one-record-standard/",
+      "title": "Cathay Cargo continues roll out of ONE Record standard",
+      "published_at": "2026-12-11T11:43:00.000Z",
+      "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
+      "week_id": "2026-W50"
+    },
+    {
+      "url": "https://www.aircargonews.net/technology/2026/12/teleport-deploys-ai-to-improve-efficiency-and-safety-at-e-commerce-hub/",
+      "title": "Teleport deploys AI to improve efficiency and safety at e-commerce hub",
+      "published_at": "2026-12-11T11:34:22.000Z",
+      "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
+      "week_id": "2026-W50"
+    },
+    {
+      "url": "https://aircargoweek.com/heathrow-autonomous-airside-logistics-programme-advances-to-next-phase/",
+      "title": "Heathrow autonomous airside logistics programme advances to next phase",
+      "published_at": "2026-12-10T10:46:45.000Z",
+      "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
+      "week_id": "2026-W50"
+    },
+    {
+      "url": "https://www.stattimes.com/air-cargo/gmr-strengthens-hyderabads-domestic-air-cargo-network-with-new-facility-12899634",
+      "title": "GMR strengthens Hyderabad's domestic air cargo network with new facility",
+      "published_at": "2026-12-11T11:20:47.000Z",
+      "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
+      "week_id": "2026-W50"
+    },
+    {
+      "url": "https://www.flightglobal.com/space/2026/12/amid-iata-warnings-over-launch-disruptions-spacex-offers-planning-service-to-airlines/",
+      "title": "Amid IATA warnings over launch disruptions, SpaceX offers planning service to airlines",
+      "published_at": "2026-12-11T19:20:52.000Z",
+      "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
+      "week_id": "2026-W50"
+    },
+    {
+      "url": "https://www.freightwaves.com/news/dhl-discloses-system-hacked-by-outside-party",
+      "title": "DHL discloses system hacked by outside party",
+      "published_at": "2026-12-11T19:31:06.000Z",
+      "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
+      "week_id": "2026-W50"
+    },
+    {
+      "url": "https://travelradar.aero/ryanair-confirmed-data-breach-in-cybersecurity-incident/",
+      "title": "Ryanair Confirmed Data Breach in Cybersecurity Incident",
+      "published_at": "2026-12-13T13:00:48.000Z",
+      "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
+      "week_id": "2026-W50"
+    },
+    {
+      "url": "https://egirisim.com/2026/12/11/tubitak-bilgemin-gelistirdigi-turkce-buyuk-dil-modeli-ailesi-bilge/",
+      "title": "TÜBİTAK BİLGEM’in geliştirdiği Türkçe büyük dil modeli ailesi: Bilge",
+      "published_at": "2026-12-11T11:13:52.000Z",
+      "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
+      "week_id": "2026-W50"
+    },
+    {
+      "url": "https://pandaily.com/isoftstone-huawei-mindagent-agent-appliance-ascend-950",
+      "title": "iSoftStone and Huawei Launch First Agent Appliance Built on MindAgent at Ascend Conference",
+      "published_at": "2026-12-14T02:12:17.000Z",
+      "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
+      "week_id": "2026-W50"
+    },
+    {
+      "url": "https://pandaily.com/shanghai-innovation-institute-openeta-eta0-27b-embodied-agent-model",
+      "title": "Shanghai Innovation Institute Open-Sources ETA0-27B Embodied Agent Model for Robot Control",
+      "published_at": "2026-12-13T07:14:01.000Z",
+      "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
+      "week_id": "2026-W50"
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+      "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+      "published_at": "2026-12-11T22:35:56.000Z",
+      "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
+      "week_id": "2026-W50"
+    },
+    {
+      "url": "https://tech.eu/2026/12/10/conduct-raises-100m-at-135bn-valuation-to-accelerate-enterprise-it-transformation/",
+      "title": "Conduct raises $100M at $1.35BN valuation to accelerate enterprise IT transformation",
+      "published_at": "2026-12-10T13:52:41.000Z",
+      "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
+      "week_id": "2026-W50"
+    },
+    {
+      "url": "https://www.wamda.com/2026/12/uae-narvo-secures-strategic-investment-huma",
+      "title": "UAE’s NARVO secures strategic investment from Huma",
+      "published_at": "2026-12-10T13:30:08.000Z",
+      "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
+      "week_id": "2026-W50"
+    },
+    {
+      "url": "https://tech.eu/2026/12/10/auterion-raises-150m-series-c-to-tackle-vendor-lock-in-in-autonomous-defence-systems/",
+      "title": "Auterion raises $150M Series C to tackle vendor lock-in in autonomous defence systems",
+      "published_at": "2026-12-10T08:18:19.000Z",
+      "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
+      "week_id": "2026-W50"
+    },
+    {
+      "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+      "title": "Black Forest Labs acquires mimic robotics",
+      "published_at": "2026-12-10T21:46:09.000Z",
+      "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
+      "week_id": "2026-W50"
+    },
+    {
+      "url": "https://nautil.us/why-robots-can-do-a-backflip-but-cant-change-a-diaper-1287499",
+      "title": "Why Robots Can Do a Backflip but Can’t Change a Diaper - Nautilus",
+      "published_at": "2026-12-09T21:00:00.000Z",
+      "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
+      "week_id": "2026-W50"
+    },
+    {
+      "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+      "title": "Dario Amodei Is TIME’s 2026 Person of the Year",
+      "published_at": "2026-12-10T12:38:02.000Z",
+      "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
+      "week_id": "2026-W50"
     }
   ]
 }
