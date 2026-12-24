@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T03:02:18.501Z",
+  "updated_at": "2026-12-21T03:01:50.785Z",
   "records": [
     {
       "url": "https://www.aircargonews.net/ground-handler/2026/09/sats-tests-autonomous-vehicles-to-speed-up-changi-handler-operations/",
@@ -1821,6 +1821,146 @@
       "published_at": "2026-12-10T12:38:02.000Z",
       "publication_id": "pilot:2026-W50:2026-12-14T03:02:18.501Z",
       "week_id": "2026-W50"
+    },
+    {
+      "url": "https://www.stattimes.com/air-cargo/pactl-pactl-west-earn-iata-security-certification-12918066",
+      "title": "PACTL, PACTL WEST earn  IATA SeMS Certification",
+      "published_at": "2026-12-17T09:01:57.000Z",
+      "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
+      "week_id": "2026-W51"
+    },
+    {
+      "url": "https://www.stattimes.com/air-cargo/airbus-adds-second-a350f-to-flight-test-campaign-12915342",
+      "title": "Airbus adds second A350F to flight-test campaign",
+      "published_at": "2026-12-16T11:13:54.000Z",
+      "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
+      "week_id": "2026-W51"
+    },
+    {
+      "url": "https://aviationindustry-news.com/tav-technologies-acquires-majority-stake-in-ai-startup-curiosity-teknoloji/",
+      "title": "TAV Technologies Acquires Majority Stake in AI Startup Curiosity Teknoloji",
+      "published_at": "2026-12-14T09:21:23.000Z",
+      "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
+      "week_id": "2026-W51"
+    },
+    {
+      "url": "https://aviationindustry-news.com/frequentis-powers-one-of-the-worlds-first-open-market-drone-ecosystems-as-australia-rolls-out-digital-utm-services/",
+      "title": "FREQUENTIS Powers One of the World’s First Open-Market Drone Ecosystems as Australia Rolls Out Digital UTM Services",
+      "published_at": "2026-12-18T10:08:15.000Z",
+      "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
+      "week_id": "2026-W51"
+    },
+    {
+      "url": "https://aircargoweek.com/ebl-adoption-reaches-critical-says-fit-alliance/",
+      "title": "eBL adoption reaches critical juncture says FIT Alliance",
+      "published_at": "2026-12-16T14:30:31.000Z",
+      "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
+      "week_id": "2026-W51"
+    },
+    {
+      "url": "https://e27.co/lionsbot-lands-us84-4m-from-freudenberg-to-turn-cleaning-robots-into-a-physical-ai-play-20261218/",
+      "title": "LionsBot lands US$84.4M from Freudenberg to turn cleaning robots into a physical AI play",
+      "published_at": "2026-12-18T10:09:14.000Z",
+      "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
+      "week_id": "2026-W51"
+    },
+    {
+      "url": "https://egirisim.com/2026/12/19/guney-kore-merkezli-wirobotics-yeni-nesil-robotlarini-ces-2027de-sergileyecek/",
+      "title": "Güney Kore merkezli WIRobotics, yeni nesil robotlarını CES 2027’de sergileyecek",
+      "published_at": "2026-12-19T01:30:33.000Z",
+      "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
+      "week_id": "2026-W51"
+    },
+    {
+      "url": "https://www.wamda.com/2026/12/b-capital-makes-uae-investment-debut-airev",
+      "title": "B Capital makes UAE investment debut with AIREV",
+      "published_at": "2026-12-14T13:14:56.000Z",
+      "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
+      "week_id": "2026-W51"
+    },
+    {
+      "url": "https://www.wamda.com/2026/12/resquad-ai-launches-arabic-vibe-coding-platform",
+      "title": "Resquad AI launches Arabic-first vibe coding platform",
+      "published_at": "2026-12-19T23:37:39.000Z",
+      "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
+      "week_id": "2026-W51"
+    },
+    {
+      "url": "https://egirisim.com/2026/12/19/envodan-18den-fazla-modele-donusebilen-elektrikli-arac-platformu-upt/",
+      "title": "ENVO’dan 18’den fazla modele dönüşebilen elektrikli araç platformu: UPT",
+      "published_at": "2026-12-19T19:31:52.000Z",
+      "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
+      "week_id": "2026-W51"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "published_at": "2026-12-16T16:00:00.000Z",
+      "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
+      "week_id": "2026-W51"
+    },
+    {
+      "url": "https://pandaily.com/ubtech-thinker-rsi-self-improving-humanoid-robot-framework",
+      "title": "UBTECH Unveils Thinker-RSI Self-Improving Framework for Humanoid Robot Control",
+      "published_at": "2026-12-21T01:45:12.000Z",
+      "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
+      "week_id": "2026-W51"
+    },
+    {
+      "url": "https://spectrum.ieee.org/california-deepfake-law",
+      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "published_at": "2026-12-19T14:00:01.000Z",
+      "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
+      "week_id": "2026-W51"
+    },
+    {
+      "url": "https://www.iotinsider.com/industries/communications/europe-commits-e225m-to-6g-as-focus-shifts-towards-deployment/",
+      "title": "Europe commits €225m to 6G as focus shifts towards deployment",
+      "published_at": "2026-12-16T11:15:34.000Z",
+      "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
+      "week_id": "2026-W51"
+    },
+    {
+      "url": "https://yourstory.com/2026/12/devsparks-delhi-mapmyindia-living-map-ai-geospatial-data",
+      "title": "MapmyIndia is building maps that fix themselves and opening them to developers",
+      "published_at": "2026-12-21T02:30:00.000Z",
+      "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
+      "week_id": "2026-W51"
+    },
+    {
+      "url": "https://pandaily.com/bytedance-seedance-2-6-api-launch-flash-pricing-cut",
+      "title": "ByteDance Opens Seedance 2.6 API, Drops 480p and Draft Mode as 2.6 Flash Pricing Falls Nearly 40%",
+      "published_at": "2026-12-21T01:45:12.000Z",
+      "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
+      "week_id": "2026-W51"
+    },
+    {
+      "url": "https://pandaily.com/chery-fulwin-t9l-horizon-starry-6p-kkclaw-whole-vehicle-agent-os",
+      "title": "Chery Fulwin T9L to Be First Mass-Production SUV With Horizon Starry 6P and KKClaw Agent OS",
+      "published_at": "2026-12-21T01:45:11.000Z",
+      "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
+      "week_id": "2026-W51"
+    },
+    {
+      "url": "https://aircargoweek.com/kruger-deploys-uavs-and-ai-ecological-survey/",
+      "title": "Kruger National Park deploys UAVs and AI for 1m-hectare ecological aerial survey",
+      "published_at": "2026-12-15T08:40:53.000Z",
+      "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
+      "week_id": "2026-W51"
+    },
+    {
+      "url": "https://www.iotinsider.com/iot-insights/technical-insights/connected-mcus-simplify-wireless-iot-design-with-integrated-processing-connectivity-and-security/",
+      "title": "Connected MCUs simplify wireless IoT design with integrated processing, connectivity, and security",
+      "published_at": "2026-12-19T09:00:57.000Z",
+      "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
+      "week_id": "2026-W51"
+    },
+    {
+      "url": "https://egirisim.com/2026/12/20/anthropic-yapay-zeka-hipotezlerine-100-milyon-dolara-kadar-destek-verecek/",
+      "title": "Anthropic, yapay zeka hipotezlerine 100 milyon dolara kadar destek verecek",
+      "published_at": "2026-12-20T06:00:25.000Z",
+      "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
+      "week_id": "2026-W51"
     }
   ]
 }
