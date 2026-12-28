@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-21T03:01:50.785Z",
+  "updated_at": "2026-12-28T03:02:11.898Z",
   "records": [
     {
       "url": "https://www.aircargonews.net/ground-handler/2026/09/sats-tests-autonomous-vehicles-to-speed-up-changi-handler-operations/",
@@ -1961,6 +1961,125 @@
       "published_at": "2026-12-20T06:00:25.000Z",
       "publication_id": "pilot:2026-W51:2026-12-21T03:01:50.785Z",
       "week_id": "2026-W51"
+    },
+    {
+      "url": "https://www.stattimes.com/air-cargo/the-thief-who-arrives-with-the-right-paperwork-12950223",
+      "title": "The thief who arrives with the right paperwork",
+      "published_at": "2026-12-26T07:45:27.000Z",
+      "publication_id": "pilot:2026-W52:2026-12-28T03:02:11.898Z",
+      "week_id": "2026-W52"
+    },
+    {
+      "url": "https://aircargoweek.com/skyways-authorisation-offshore-autonomous-flights/",
+      "title": "Skyways secures four-year FAA authorisation for offshore autonomous flights",
+      "published_at": "2026-12-22T11:10:47.000Z",
+      "publication_id": "pilot:2026-W52:2026-12-28T03:02:11.898Z",
+      "week_id": "2026-W52"
+    },
+    {
+      "url": "https://aircargoweek.com/medical-samples-delivered-by-drone-arrive-in-abu-dhabi/",
+      "title": "Medical samples delivered by drone arrive in Abu Dhabi",
+      "published_at": "2026-12-21T11:43:09.000Z",
+      "publication_id": "pilot:2026-W52:2026-12-28T03:02:11.898Z",
+      "week_id": "2026-W52"
+    },
+    {
+      "url": "https://aviationindustry-news.com/the-end-of-stop-and-check-aruba-brings-the-worlds-first-sita-border-flow-lane-to-life/",
+      "title": "The End of Stop-and-Check: Aruba Brings the World’s First SITA Border Flow Lane™ to Life",
+      "published_at": "2026-12-21T10:31:53.000Z",
+      "publication_id": "pilot:2026-W52:2026-12-28T03:02:11.898Z",
+      "week_id": "2026-W52"
+    },
+    {
+      "url": "https://egirisim.com/2026/12/24/palo-alto-networks-yapay-zeka-girisimi-terra-securityyi-550-milyon-dolara-satin-aliyor/",
+      "title": "Palo Alto Networks, yapay zeka girişimi Terra Security’yi 550 milyon dolara satın alıyor",
+      "published_at": "2026-12-24T09:06:00.000Z",
+      "publication_id": "pilot:2026-W52:2026-12-28T03:02:11.898Z",
+      "week_id": "2026-W52"
+    },
+    {
+      "url": "https://pandaily.com/ace-robotics-xiaoman-xiaoxin-xiaotu-robots-dual-brain-architecture",
+      "title": "ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Architecture",
+      "published_at": "2026-12-26T07:11:27.000Z",
+      "publication_id": "pilot:2026-W52:2026-12-28T03:02:11.898Z",
+      "week_id": "2026-W52"
+    },
+    {
+      "url": "https://techcabal.com/2026/12/24/south-african-ca-assistant-expands-canada/",
+      "title": "South African AI startup takes its accounting tool to Canada",
+      "published_at": "2026-12-24T11:38:22.000Z",
+      "publication_id": "pilot:2026-W52:2026-12-28T03:02:11.898Z",
+      "week_id": "2026-W52"
+    },
+    {
+      "url": "https://spectrum.ieee.org/analog-ai-chips",
+      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+      "published_at": "2026-12-26T15:00:02.000Z",
+      "publication_id": "pilot:2026-W52:2026-12-28T03:02:11.898Z",
+      "week_id": "2026-W52"
+    },
+    {
+      "url": "https://www.scmp.com/tech/big-tech/article/3379387/huawei-ev-partner-seres-ai-both-selling-point-and-barrier-going-global",
+      "title": "At Huawei EV partner Seres, AI is both a selling point and a barrier to going global",
+      "published_at": "2026-12-26T06:38:09.000Z",
+      "publication_id": "pilot:2026-W52:2026-12-28T03:02:11.898Z",
+      "week_id": "2026-W52"
+    },
+    {
+      "url": "https://egirisim.com/2026/12/23/uber-ve-weride-otonom-arac-is-birligini-londraya-tasiyor/",
+      "title": "Uber ve WeRide, otonom araç iş birliğini Londra’ya taşıyor",
+      "published_at": "2026-12-23T12:50:00.000Z",
+      "publication_id": "pilot:2026-W52:2026-12-28T03:02:11.898Z",
+      "week_id": "2026-W52"
+    },
+    {
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379127/minimax-teams-four-chinese-chip-software-firms-boost-ai-powered-eda-tools",
+      "title": "MiniMax teams up with 4 Chinese chip software firms to boost AI-powered EDA tools",
+      "published_at": "2026-12-23T09:31:02.000Z",
+      "publication_id": "pilot:2026-W52:2026-12-28T03:02:11.898Z",
+      "week_id": "2026-W52"
+    },
+    {
+      "url": "https://pandaily.com/tencent-cloud-ai-gateway-model-mcp-agent-ai-registry",
+      "title": "Tencent Cloud Releases AI Gateway Combining Model, MCP and Agent Gateways",
+      "published_at": "2026-12-27T04:16:12.000Z",
+      "publication_id": "pilot:2026-W52:2026-12-28T03:02:11.898Z",
+      "week_id": "2026-W52"
+    },
+    {
+      "url": "https://siliconcanals.com/stmicroelectronics-st-lumiere-optical-engines/",
+      "title": "STMicroelectronics bundles lasers, photonics and BiCMOS into ST Lumiere for AI data centres",
+      "published_at": "2026-12-26T12:22:13.000Z",
+      "publication_id": "pilot:2026-W52:2026-12-28T03:02:11.898Z",
+      "week_id": "2026-W52"
+    },
+    {
+      "url": "https://www.stattimes.com/logistics/dhl-outlines-logistics-challenges-in-asias-data-centre-growth-12950037",
+      "title": "DHL outlines logistics challenges in Asia's data centre growth",
+      "published_at": "2026-12-26T06:54:17.000Z",
+      "publication_id": "pilot:2026-W52:2026-12-28T03:02:11.898Z",
+      "week_id": "2026-W52"
+    },
+    {
+      "url": "https://safariindia.com/swiggy-expands-ai-powered-guru-platform/",
+      "title": "Swiggy Expands AI-Powered ‘Guru’ Platform for Restaurant Partners",
+      "published_at": "2026-12-26T10:30:59.000Z",
+      "publication_id": "pilot:2026-W52:2026-12-28T03:02:11.898Z",
+      "week_id": "2026-W52"
+    },
+    {
+      "url": "https://webrazzi.com/2026/12/24/anthropicin-yapay-zeka-ajanlarinin-hile-yaptigi-ve-kanitlari-gizlemeye-calistigi-ortaya-cikti/",
+      "title": "Anthropic'in yapay zeka ajanlarının hile yaptığı ve kanıtları gizlemeye çalıştığı ortaya çıktı",
+      "published_at": "2026-12-24T14:30:00.000Z",
+      "publication_id": "pilot:2026-W52:2026-12-28T03:02:11.898Z",
+      "week_id": "2026-W52"
+    },
+    {
+      "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "title": "Humanoid Robots Take a Step Back From Legs",
+      "published_at": "2026-12-24T14:00:03.000Z",
+      "publication_id": "pilot:2026-W52:2026-12-28T03:02:11.898Z",
+      "week_id": "2026-W52"
     }
   ]
 }
